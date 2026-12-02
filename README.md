@@ -16,7 +16,7 @@ I am a PhD Candidate in Information Systems at Eindhoven University of Technolog
 
 *Eindhoven University of Technology (TU/e) & Eindhoven Artificial Intelligence Systems Institute (EAISI)* | Jun 2024 – Present
 
-* Research Focus: Multiscale probabilistic modeling of non-stationary behavioral/wearable event logs, constrained conservative reinforcement learning for JITAIs, neurosymbolic multi-agent LLM systems, and ontology-grounded GraphRAG benchmarks for digital health twins (Horizon Europe iBeChange, Grant No. 101136840).
+* Research Focus: Reinforcement learning, neurosymbolic multi-agent LLM systems, and ontology-grounded GraphRAG benchmarks for for personalized digital health interventions, simulation and digital twinning (Horizon Europe iBeChange, Grant No. 101136840).
 
 **Doctor of Medicine (MD) & Master of Public Health (MPH)**
 
