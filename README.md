@@ -94,7 +94,7 @@ I am a PhD Candidate in Information Systems at Eindhoven University of Technolog
 
 ### Medical, Clinical & Molecular Biology Research *(Selected Peer-Reviewed)*
 
-*Google Scholar: 412+ citations, h-index = 13 | Scopus: 259+ citations, h-index = 11*
+*Google Scholar: 412+ citations, h-index = 13 | Scopus: 300+ citations, h-index = 12*
 
 * **Immunogenetics & Oncology:**
 
